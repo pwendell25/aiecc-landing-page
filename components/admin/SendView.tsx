@@ -221,8 +221,8 @@ export default function SendView({
       ])
       setTestSent(true)
       onToast('Test sent to ' + testEmail.trim())
-    } catch {
-      onToast('Test send failed. Check your mail setup.')
+    } catch (err) {
+      onToast('Test send failed: ' + ((err as Error).message || 'unknown error'))
     } finally {
       setTestSending(false)
     }
@@ -251,19 +251,25 @@ export default function SendView({
           attachmentName: sendTpl.attachmentName,
         }))
       )
+    } catch (err) {
+      onToast('Send failed: ' + ((err as Error).message || 'unknown error'))
+      setSending(false)
+      return
+    }
+    // The emails are already out at this point, so a failure here must not read as "send failed".
+    try {
       await addCampaign({
         templateId: sendTpl.id,
         templateName: sendTpl.name,
         subject: sendSubject,
         recipientCount: recipientContacts.length,
       })
-      setSendResult({ count: recipientContacts.length, name: sendTpl.name })
-      setSendRecipients([])
     } catch {
-      onToast('Send failed. Check your mail setup.')
-    } finally {
-      setSending(false)
+      onToast('Emails sent, but the campaign could not be saved to history.')
     }
+    setSendResult({ count: recipientContacts.length, name: sendTpl.name })
+    setSendRecipients([])
+    setSending(false)
   }
 
   if (sendResult) {

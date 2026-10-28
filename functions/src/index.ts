@@ -99,6 +99,7 @@ export const sendMail = onCall({ secrets: [resendApiKey] }, async (request) => {
   try {
     return { sent: await sendViaResend(recipients) }
   } catch (err) {
+    logger.error('sendMail failed', { error: (err as Error).message, recipients: recipients.length })
     throw new HttpsError('internal', (err as Error).message)
   }
 })
