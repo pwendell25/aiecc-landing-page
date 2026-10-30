@@ -1,8 +1,9 @@
 'use client'
 
 import { useState } from 'react'
-import { testimonialWall } from '@/constants/data'
+import { testimonialWall, LINKEDIN_REVIEWS_URL } from '@/constants/data'
 import Avatar from '@/components/ui/Avatar'
+import LinkedInIcon from '@/components/icons/LinkedInIcon'
 
 /* Every testimonial, in the clients' own words. Collapsed to a few rows so the
    page stays short until someone asks for more. */
@@ -48,7 +49,7 @@ export default function TestimonialWall() {
           )}
         </div>
 
-        <div className="mt-8 flex justify-center">
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
           <button
             type="button"
             onClick={() => setOpen((o) => !o)}
@@ -58,6 +59,10 @@ export default function TestimonialWall() {
           >
             {open ? 'Show fewer' : `Show all ${testimonialWall.length} testimonials`}
           </button>
+          <a href={LINKEDIN_REVIEWS_URL} target="_blank" rel="noopener" className="btn btn-ink">
+            <LinkedInIcon size={16} />
+            Read verified client reviews on LinkedIn
+          </a>
         </div>
       </div>
     </section>

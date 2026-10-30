@@ -11,6 +11,8 @@ import type {
 } from '@/types'
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/randall-re-ii/'
+// Public view of the LinkedIn service page, where verified clients leave reviews. Not the /admin/ URL.
+export const LINKEDIN_REVIEWS_URL = 'https://www.linkedin.com/services/page/28063a3203928b5329/'
 export const SUPPORT_EMAIL = 'support@ai-careercoaching.com'
 
 export const stats: Stat[] = [
