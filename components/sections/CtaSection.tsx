@@ -22,8 +22,8 @@ export default function CtaSection() {
             Message me on LinkedIn
           </a>
           <p className="m-0 mt-2 t-small text-[rgba(244,237,224,0.55)] max-w-[300px]">
-            Every engagement carries a 100% money-back guarantee: a better offer within 90 days, or
-            you don&apos;t pay.
+            Our guarantee: we work with you until you find a job. Most clients land in under 90
+            days.
           </p>
         </div>
       </div>

@@ -53,8 +53,9 @@ export default function HeroSection() {
           </h1>
           <p className="t-lead mt-6 mx-auto max-w-[560px] hero-rise" style={{ ['--d' as string]: '120ms' }}>
             A 90-day, AI-enhanced coaching program that repositions you so the right roles come to
-            you, instead of you disappearing into another applicant portal. Your career
-            breakthrough, in 90 days or less.
+            you, instead of you disappearing into another applicant portal. Most job seekers spend
+            90 to 120 days on the market; most of our clients land in under 90. And we work with you
+            until you find a job.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3 hero-rise" style={{ ['--d' as string]: '220ms' }}>
             <a href={LINKEDIN_URL} target="_blank" rel="noopener" className="btn btn-gold">

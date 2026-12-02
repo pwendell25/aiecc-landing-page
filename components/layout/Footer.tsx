@@ -21,7 +21,7 @@ export default function Footer() {
             </Link>
             <p className="t-small text-stone mt-4">
               A 90-day, AI-enhanced coaching program for defense and GovCon leaders, manager to
-              director. A better offer in 90 days or less, or your money back.
+              director. Most clients land in under 90 days, and we work with you until you find a job.
             </p>
           </div>
 

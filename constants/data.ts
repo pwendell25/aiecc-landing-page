@@ -18,7 +18,7 @@ export const SUPPORT_EMAIL = 'support@ai-careercoaching.com'
 export const stats: Stat[] = [
   { value: 'Top 1%', description: 'LinkedIn Top Voice in Career Coaching, 2024 & 2025' },
   { value: '95%', description: 'client success rate across the program' },
-  { value: '90 days', description: 'or less to results, guaranteed, or your money back' },
+  { value: '<90 days', description: 'for most clients to land a role, vs. a 90–120 day market average' },
   { value: '80+', description: 'verified recommendations & client testimonials' },
 ]
 
@@ -95,6 +95,7 @@ export const aboutBullets: string[] = [
   'Hiring manager. He knows what gets a resume shortlisted, and what gets it skipped',
   "Ran 13 roles' worth of work with AI and automation, saving his company up to $1.2M a year in salary",
   'LinkedIn Top Voice in Career Coaching, 2024 and 2025, a top 1% recognition',
+  'Has worked and volunteered with 7 Eagle, FourBlock, MilMentor, Veterati, and many more veteran organizations',
 ]
 
 export const companies: Company[] = [

@@ -28,7 +28,7 @@ const redHatDisplay = Red_Hat_Display({
 export const metadata: Metadata = {
   title: 'AI-Enhanced Career Coaching',
   description:
-    'A 90-day, AI-enhanced program for defense professionals, executives, and career-driven leaders. Land a competitive offer in under 90 days, or your money back.',
+    'A 90-day, AI-enhanced program for defense professionals, executives, and career-driven leaders. Most clients land in under 90 days, and we work with you until you find a job.',
   icons: {
     icon: '/assets/images/AI-Driven Career Coaching Logo (1).png',
   },
