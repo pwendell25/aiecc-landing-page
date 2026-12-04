@@ -39,7 +39,7 @@ export default function AboutSection() {
           </ul>
           <p className="t-body mt-6 text-stone max-w-[62ch]">
             His clients aren&apos;t underqualified. They&apos;re underpositioned. The work fixes
-            that, with one outcome in mind: the right job, and he stays with you until you land it.
+            that, with one outcome in mind: the right job.
           </p>
 
           {/* The facts, as a ledger beside the person they belong to */}

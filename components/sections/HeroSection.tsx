@@ -1,5 +1,5 @@
-import LinkedInIcon from '@/components/icons/LinkedInIcon'
-import { heroOutcomes, heroProof, LINKEDIN_URL } from '@/constants/data'
+import CalendarIcon from '@/components/icons/CalendarIcon'
+import { heroOutcomes, heroProof, discoveryCallLink } from '@/constants/data'
 import type { HeroOutcome } from '@/types'
 
 /* Desktop positions for the outcome constellation, one per card. */
@@ -49,18 +49,19 @@ export default function HeroSection() {
             For defense &amp; GovCon leaders, manager to director
           </p>
           <h1 className="t-display m-0 text-ink hero-rise" style={{ ['--d' as string]: '60ms' }}>
-            You have the record. The market just can&apos;t see it yet.
+            You&apos;re getting interviews. So why aren&apos;t you getting offers?
           </h1>
           <p className="t-lead mt-6 mx-auto max-w-[560px] hero-rise" style={{ ['--d' as string]: '120ms' }}>
-            A 90-day, AI-enhanced coaching program that repositions you so the right roles come to
-            you, instead of you disappearing into another applicant portal. Most job seekers spend
-            90 to 120 days on the market; most of our clients land in under 90. And we work with you
-            until you find a job.
+            You&apos;ve spent years building your experience. Now you&apos;re applying to jobs every
+            day, getting through HR screens, and losing momentum when it matters most. The longer
+            the search goes on, the harder it becomes to stay confident. We help experienced defense
+            and GovCon professionals reposition their experience, connect with decision-makers and
+            prepare for the interviews that stand between them and their next role.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3 hero-rise" style={{ ['--d' as string]: '220ms' }}>
-            <a href={LINKEDIN_URL} target="_blank" rel="noopener" className="btn btn-gold">
-              <LinkedInIcon size={16} />
-              Tell me where you&apos;re stuck
+            <a {...discoveryCallLink} className="btn btn-gold">
+              <CalendarIcon size={16} />
+              Book a Discovery Call
             </a>
             <a href="#testimonials" className="btn btn-linen">
               Review my A+ testimonials

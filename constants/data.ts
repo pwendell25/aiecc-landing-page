@@ -15,10 +15,36 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/randall-re-ii/'
 export const LINKEDIN_REVIEWS_URL = 'https://www.linkedin.com/services/page/28063a3203928b5329/'
 export const SUPPORT_EMAIL = 'support@ai-careercoaching.com'
 
+/**
+ * Discovery call booking link (Randall's Calendly "Discovery Call" event). Every primary CTA on
+ * the page points here. If it is ever emptied, a production build stops with an error (below),
+ * so a page without a real booking link can't be deployed.
+ */
+export const DISCOVERY_CALL_URL = 'https://calendly.com/ai-enhanced-coaching/45-minute-discovery-call'
+if (
+  !DISCOVERY_CALL_URL &&
+  typeof window === 'undefined' &&
+  process.env.NODE_ENV === 'production' &&
+  !process.env.ALLOW_MISSING_BOOKING_URL
+) {
+  throw new Error('DISCOVERY_CALL_URL in constants/data.ts is empty. Add the verified booking link before building.')
+}
+/** Link props for every "Book a Discovery Call" button. Local previews fall back to a harmless anchor. */
+export const discoveryCallLink = DISCOVERY_CALL_URL
+  ? { href: DISCOVERY_CALL_URL, target: '_blank', rel: 'noopener' }
+  : { href: '#booking-link-pending' }
+
+/** Owner-confirmed guarantee, word for word. Do not paraphrase it anywhere on the site. */
+export const GUARANTEE = 'We will work with you until you find a job, or your money back.'
+/** Typical timeframe. A range, not a deadline, and not part of the guarantee. */
+export const TYPICAL_DURATION = 'Most clients find a job within 90–120 days.'
+/** Current full-program price. No promotional pricing (Randall, Dec 1 2026). */
+export const PROGRAM_PRICE = '$4,500'
+
 export const stats: Stat[] = [
   { value: 'Top 1%', description: 'LinkedIn Top Voice in Career Coaching, 2024 & 2025' },
   { value: '95%', description: 'client success rate across the program' },
-  { value: '<90 days', description: 'for most clients to land a role, vs. a 90–120 day market average' },
+  { value: '90–120 days', description: 'for most clients to find a job. A typical range, not a deadline' },
   { value: '80+', description: 'verified recommendations & client testimonials' },
 ]
 
@@ -95,7 +121,7 @@ export const aboutBullets: string[] = [
   'Hiring manager. He knows what gets a resume shortlisted, and what gets it skipped',
   "Ran 13 roles' worth of work with AI and automation, saving his company up to $1.2M a year in salary",
   'LinkedIn Top Voice in Career Coaching, 2024 and 2025, a top 1% recognition',
-  'Has worked and volunteered with 7 Eagle, FourBlock, MilMentor, Veterati, and many more veteran organizations',
+  'Has worked and volunteered with 7 Eagle, FourBlock, MilMentor, Veterati, Post Veterati, and many more veteran organizations',
 ]
 
 export const companies: Company[] = [
@@ -121,37 +147,37 @@ export const processSteps: ProcessStep[] = [
     number: '01',
     title: 'Onboarding',
     description:
-      "Set the plan, targets, and pace with your coach, starting with an AI market briefing: what's shaping hiring right now and exactly what to focus on.",
+      "Set the plan, targets, and pace with your coach, starting with an AI market briefing on what's shaping hiring right now, so that you know exactly what's expected of you from day one.",
   },
   {
     number: '02',
     title: 'Clarity Call & Marketing Material',
     description:
-      'We build a customized career strategy targeting your next role and where you want to be in the future, then create the marketing material to get you there.',
+      'We build a customized career strategy targeting your next role and where you want to be in the future, then create the marketing material to match, so that you target roles aligned with your experience and goals.',
   },
   {
     number: '03',
     title: 'Optimizing with AI',
     description:
-      'Your resume, LinkedIn, and cover letter rebuilt with AI around the roles you want, so you beat the ATS and AI screeners instead of getting filtered out by them.',
+      'Your resume, LinkedIn, and cover letter rebuilt with AI around the roles you want, so that you get past the ATS and AI screeners and recruiters and hiring teams can recognize your value.',
   },
   {
     number: '04',
     title: 'Networking',
     description:
-      'Get in front of decision-makers before roles are posted. Content, outreach, and referrals that open the hidden job market and let you bypass hundreds of applicants.',
+      'Get in front of decision-makers before roles are posted, with content, outreach, and referrals into the hidden job market, so that you build relationships with the people who hire and open up referral opportunities.',
   },
   {
     number: '05',
     title: 'Interview Preparation',
     description:
-      'Learn directly from actively hired professionals in the defense industry how to consistently convert interviews into offers.',
+      'Learn directly from actively hired professionals in the defense industry, with real-time feedback on how you tell your story, so that you communicate your experience confidently and stand out from the other candidates.',
   },
   {
     number: '06',
     title: 'Salary Negotiation',
     description:
-      'Master negotiation strategies that can put up to an extra $70K in your salary, plus hybrid/remote flexibility, perks, and more.',
+      'Negotiation strategy for the whole package: salary, hybrid/remote flexibility, perks, and more, so that you evaluate the complete offer instead of taking the first number on the table.',
   },
 ]
 
@@ -220,12 +246,12 @@ export const faqs: Faq[] = [
   {
     question: 'What does one-to-one coaching cover?',
     answer:
-      "Everything in the six steps: your positioning, an AI-rebuilt resume and LinkedIn, networking into the hidden job market, interview prep, and salary negotiation. It's done with you, around the roles you want, not pulled from a template.",
+      `Everything in the six steps: your positioning, an AI-rebuilt resume and LinkedIn, networking into the hidden job market, interview prep, and salary negotiation. It starts with an onboarding session, then weekly one-to-one sessions where you leave with specific action items, plus access to the community, resources, and group sessions. It's done with you, around the roles you want, not pulled from a template. The full program is ${PROGRAM_PRICE}. ${GUARANTEE}`,
   },
   {
     question: 'How do I start?',
     answer:
-      "Message me on LinkedIn and tell me where you're stuck: your current role, where you want to go, and what isn't working. If it looks like a fit, I'll send you a link to book a discovery call.",
+      "Book a discovery call. Come ready to talk about your current role, where you want to go, and where your search is stalling. If it's a fit, we'll walk through the program and next steps on the call. If it isn't, I'll tell you that too.",
   },
   {
     question: "Is this right for me if I'm still employed?",

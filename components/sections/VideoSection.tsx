@@ -57,7 +57,7 @@ export default function VideoSection() {
           <h2 className="t-heading m-0 text-ink">Live on 7 Eagle Academy.</h2>
           <p className="t-lead mt-5">
             Sessions with 7 Eagle Group on positioning, AI, and how leadership roles really get
-            filled. Hear how Randall thinks before you message him.
+            filled. Hear how Randall thinks before you book a discovery call.
           </p>
         </div>
 

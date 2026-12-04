@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import LinkedInIcon from '@/components/icons/LinkedInIcon'
-import { LINKEDIN_URL } from '@/constants/data'
+import CalendarIcon from '@/components/icons/CalendarIcon'
+import { discoveryCallLink } from '@/constants/data'
 
 const links = [
   { href: '#process', label: 'The program' },
@@ -28,7 +28,7 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <div className="flex items-center gap-2 sm:gap-7">
+        <div className="flex items-center gap-2 sm:gap-7 lg:gap-5 xl:gap-7">
           {links.map((l) => (
             <a
               key={l.href}
@@ -38,9 +38,9 @@ export default function Navbar() {
               {l.label}
             </a>
           ))}
-          <a href={LINKEDIN_URL} target="_blank" rel="noopener" className="btn btn-ink !px-4 !py-3 text-[14px] whitespace-nowrap">
-            <LinkedInIcon size={14} />
-            Message Randall
+          <a {...discoveryCallLink} className="btn btn-ink !px-4 !py-3 text-[14px] whitespace-nowrap">
+            <CalendarIcon size={14} />
+            Book a Discovery Call
           </a>
         </div>
       </div>

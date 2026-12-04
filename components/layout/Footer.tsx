@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import Image from 'next/image'
-import { LINKEDIN_URL, SUPPORT_EMAIL } from '@/constants/data'
+import { GUARANTEE, LINKEDIN_URL, SUPPORT_EMAIL } from '@/constants/data'
 
 export default function Footer() {
   return (
@@ -20,8 +20,8 @@ export default function Footer() {
               <span className="font-serif text-[18px] leading-none whitespace-nowrap">AI-Enhanced Career Coaching</span>
             </Link>
             <p className="t-small text-stone mt-4">
-              A 90-day, AI-enhanced coaching program for defense and GovCon leaders, manager to
-              director. Most clients land in under 90 days, and we work with you until you find a job.
+              AI-enhanced career coaching for defense and GovCon leaders, manager to director.{' '}
+              {GUARANTEE}
             </p>
           </div>
 

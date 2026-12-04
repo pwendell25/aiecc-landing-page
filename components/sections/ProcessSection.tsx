@@ -1,4 +1,4 @@
-import { processSteps, LINKEDIN_URL } from '@/constants/data'
+import { processSteps, discoveryCallLink, PROGRAM_PRICE } from '@/constants/data'
 
 export default function ProcessSection() {
   return (
@@ -6,14 +6,16 @@ export default function ProcessSection() {
       <div className="max-w-[1180px] mx-auto px-6 sm:px-10 py-[clamp(72px,9vw,120px)] grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
         {/* Intro — sticks while the steps scroll */}
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <h2 className="t-heading m-0 text-ink">Six steps over ninety days, with one outcome.</h2>
+          <h2 className="t-heading m-0 text-ink">Six steps toward your next career move.</h2>
           <p className="t-lead mt-5 max-w-[440px]">
-            It&apos;s self-paced: the faster you work, the faster you get results. Some clients land
-            in 30 days. Every step is built around your experience and the roles you actually want,
-            never a generic template.
+            You may have already tried career advice, a resume writer or another coach, and not
+            gotten the results you expected. This isn&apos;t a course or a resume-writing service.
+            It&apos;s one-to-one support through every step of your search, built around your
+            experience and the roles you actually want, never a generic template.
           </p>
-          <a href={LINKEDIN_URL} target="_blank" rel="noopener" className="btn btn-linen mt-8">
-            Ask whether it fits your search
+          <p className="t-heading-sm m-0 mt-6 text-ink">Full Program: {PROGRAM_PRICE}</p>
+          <a {...discoveryCallLink} className="btn btn-linen mt-8">
+            Book a Discovery Call
           </a>
         </div>
 
